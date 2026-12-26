@@ -1,7 +1,7 @@
-// Generated from frzyc/genshin-optimizer 10.38.1. Do not edit by hand.
+// Generated from frzyc/genshin-optimizer 10.41.0. Do not edit by hand.
 // Run `npm run sync-data` to refresh these canonical GOOD mappings.
 
-export const GENSHIN_OPTIMIZER_REVISION = "10.38.1";
+export const GENSHIN_OPTIMIZER_REVISION = "10.41.0";
 
 export const TALENT_LIMITS = [1,1,2,4,6,8,10];
 
@@ -47,6 +47,16 @@ export const CONSTELLATION_TALENT_BOOSTS = {
     }
   },
   "Amber": {
+    "3": {
+      "slot": "burst",
+      "amount": 3
+    },
+    "5": {
+      "slot": "skill",
+      "amount": 3
+    }
+  },
+  "Anastasya": {
     "3": {
       "slot": "burst",
       "amount": 3
@@ -227,6 +237,16 @@ export const CONSTELLATION_TALENT_BOOSTS = {
     }
   },
   "Dahlia": {
+    "3": {
+      "slot": "burst",
+      "amount": 3
+    },
+    "5": {
+      "slot": "skill",
+      "amount": 3
+    }
+  },
+  "Danica": {
     "3": {
       "slot": "burst",
       "amount": 3
@@ -686,6 +706,16 @@ export const CONSTELLATION_TALENT_BOOSTS = {
       "amount": 3
     }
   },
+  "Mitya": {
+    "3": {
+      "slot": "skill",
+      "amount": 3
+    },
+    "5": {
+      "slot": "auto",
+      "amount": 3
+    }
+  },
   "Mona": {
     "3": {
       "slot": "burst",
@@ -986,6 +1016,16 @@ export const CONSTELLATION_TALENT_BOOSTS = {
       "amount": 3
     }
   },
+  "Valeriy": {
+    "3": {
+      "slot": "auto",
+      "amount": 3
+    },
+    "5": {
+      "slot": "skill",
+      "amount": 3
+    }
+  },
   "Varesa": {
     "3": {
       "slot": "burst",
@@ -1013,6 +1053,26 @@ export const CONSTELLATION_TALENT_BOOSTS = {
     },
     "5": {
       "slot": "skill",
+      "amount": 3
+    }
+  },
+  "Vesna": {
+    "3": {
+      "slot": "skill",
+      "amount": 3
+    },
+    "5": {
+      "slot": "burst",
+      "amount": 3
+    }
+  },
+  "Vodyanitsa": {
+    "3": {
+      "slot": "skill",
+      "amount": 3
+    },
+    "5": {
+      "slot": "burst",
       "amount": 3
     }
   },
@@ -1377,7 +1437,13 @@ export const CHARACTER_ID_MAP = {
   "10000131": "Nicole",
   "10000132": "Prune",
   "10000133": "Sandrone",
+  "10000136": "Mitya",
+  "10000137": "Valeriy",
+  "10000140": "Vodyanitsa",
+  "10000143": "Vesna",
+  "10000147": "Danica",
   "10000148": "Alyosha",
+  "10000149": "Anastasya",
   "10000150": "Odette"
 };
 
@@ -1420,6 +1486,8 @@ export const WEAPON_ID_MAP = {
   "11434": "MoonweaversDawn",
   "11435": "HereticsMoltenBlade",
   "11436": "Emberwell",
+  "11437": "NewBough",
+  "11438": "SilverLight",
   "11501": "AquilaFavonia",
   "11502": "SkywardBlade",
   "11503": "FreedomSworn",
@@ -1438,6 +1506,7 @@ export const WEAPON_ID_MAP = {
   "11519": "LightbearingMoonshard",
   "11520": "WhitelakeFrostfeather",
   "11521": "ExaiphanesBlade",
+  "11522": "BeyondTheChrysalis",
   "12101": "WasterGreatsword",
   "12201": "OldMercsPal",
   "12301": "FerrousShadow",
@@ -1472,6 +1541,7 @@ export const WEAPON_ID_MAP = {
   "12433": "MasterKey",
   "12435": "ForgedByTheGoldenMelody",
   "12436": "BladeOfAtonement",
+  "12438": "BlazingLionfang",
   "12501": "SkywardPride",
   "12502": "WolfsGravestone",
   "12503": "SongOfBrokenPines",
@@ -1483,6 +1553,7 @@ export const WEAPON_ID_MAP = {
   "12514": "AThousandBlazingSuns",
   "12515": "GestOfTheMightyWolf",
   "12516": "ATeaspoonOfTranscendence",
+  "12517": "TorrentsOfSpring",
   "13101": "BeginnersProtector",
   "13201": "IronPoint",
   "13301": "WhiteTassel",
@@ -1560,6 +1631,7 @@ export const WEAPON_ID_MAP = {
   "14434": "DawningFrost",
   "14435": "ClashOfKings",
   "14436": "EchoesOfTheHeart",
+  "14437": "WintersHeavyHeart",
   "14501": "SkywardAtlas",
   "14502": "LostPrayerToTheSacredWinds",
   "14504": "MemoryOfDust",
@@ -1579,6 +1651,8 @@ export const WEAPON_ID_MAP = {
   "14521": "ReliquaryOfTruth",
   "14522": "NocturnesCurtainCall",
   "14523": "AngelosHeptades",
+  "14524": "HymnOfTheMaelstrom",
+  "14525": "StarsealedEdict",
   "15101": "HuntersBow",
   "15201": "SeasonedHuntersBow",
   "15301": "RavenBow",
@@ -1616,6 +1690,7 @@ export const WEAPON_ID_MAP = {
   "15434": "RainbowSerpentsRainBow",
   "15435": "JadeVista",
   "15436": "CovenantOfFrostAndSnow",
+  "15437": "BreezeborneRefrain",
   "15501": "SkywardHarp",
   "15502": "AmosBow",
   "15503": "ElegyForTheEnd",
@@ -1627,7 +1702,8 @@ export const WEAPON_ID_MAP = {
   "15513": "SilvershowerHeartstrings",
   "15514": "AstralVulturesCrimsonPlumage",
   "15515": "TheDaybreakChronicles",
-  "15516": "GoldenFrostboundOath"
+  "15516": "GoldenFrostboundOath",
+  "15517": "Silverdawn"
 };
 
 export const ARTIFACT_SET_ID_MAP = {
@@ -1693,7 +1769,9 @@ export const ARTIFACT_SET_ID_MAP = {
   "15045": "CelestialGift",
   "15046": "DisenchantmentInDeepShadow",
   "15047": "ScarletProof",
-  "15048": "HeartOfTheFurnace"
+  "15048": "HeartOfTheFurnace",
+  "15049": "EpochalAdvent",
+  "15050": "EmpyreanSojourn"
 };
 
 export const ARTIFACT_PIECE_SET_ID_MAP = {
@@ -2247,6 +2325,26 @@ export const ARTIFACT_PIECE_SET_ID_MAP = {
   "23858": "15048",
   "23859": "15048",
   "23860": "15048",
+  "23861": "15049",
+  "23862": "15049",
+  "23863": "15049",
+  "23864": "15049",
+  "23865": "15049",
+  "23866": "15049",
+  "23867": "15049",
+  "23868": "15049",
+  "23869": "15049",
+  "23870": "15049",
+  "23871": "15050",
+  "23872": "15050",
+  "23873": "15050",
+  "23874": "15050",
+  "23875": "15050",
+  "23876": "15050",
+  "23877": "15050",
+  "23878": "15050",
+  "23879": "15050",
+  "23880": "15050",
   "24101": "15001",
   "24102": "15001",
   "24103": "15020",
@@ -2937,6 +3035,46 @@ export const ARTIFACT_PIECE_SET_ID_MAP = {
   "48544": "15048",
   "48553": "15048",
   "48554": "15048",
+  "49412": "15049",
+  "49413": "15049",
+  "49422": "15049",
+  "49423": "15049",
+  "49432": "15049",
+  "49433": "15049",
+  "49442": "15049",
+  "49443": "15049",
+  "49452": "15049",
+  "49453": "15049",
+  "49513": "15049",
+  "49514": "15049",
+  "49523": "15049",
+  "49524": "15049",
+  "49533": "15049",
+  "49534": "15049",
+  "49543": "15049",
+  "49544": "15049",
+  "49553": "15049",
+  "49554": "15049",
+  "50412": "15050",
+  "50413": "15050",
+  "50422": "15050",
+  "50423": "15050",
+  "50432": "15050",
+  "50433": "15050",
+  "50442": "15050",
+  "50443": "15050",
+  "50452": "15050",
+  "50453": "15050",
+  "50513": "15050",
+  "50514": "15050",
+  "50523": "15050",
+  "50524": "15050",
+  "50533": "15050",
+  "50534": "15050",
+  "50543": "15050",
+  "50544": "15050",
+  "50553": "15050",
+  "50554": "15050",
   "51110": "10001",
   "51111": "10001",
   "51112": "10001",
